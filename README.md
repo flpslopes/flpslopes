@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou Felipe Lopes Ferreira 👋
 
-<!--
-**flpslopes/flpslopes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação na Estácio (7º período), de São Gonçalo (RJ), em busca de oportunidades de estágio/júnior em TI.
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Java · Python · JavaScript · SQL · APIs REST · HTML/CSS · PHP · C
+
+Interesse em automação e desenvolvimento web.
+
+## Projeto em destaque
+
+**Sistema de Gestão para Clube Náutico** — projeto de gestão voltado à rotina de um clube náutico.
+
+Nos repositórios fixados estão trabalhos acadêmicos reais de estrutura de dados, arquitetura cliente-servidor e desenvolvimento web.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/felipe-lopes-394329312)
